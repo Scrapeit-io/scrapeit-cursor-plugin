@@ -1,0 +1,34 @@
+{
+  "name": "scrapeit",
+  "version": "1.0.0",
+  "description": "Scrape any web page, search Google and Amazon, get Zillow, Booking, Yelp and more as JSON through the ScrapeIt MCP server.",
+  "author": {
+    "name": "ScrapeIt",
+    "email": "support@scrapeit.io"
+  },
+  "homepage": "https://docs.scrapeit.io/products/mcp-server",
+  "keywords": [
+    "web-scraping",
+    "scraping",
+    "serp",
+    "google-search",
+    "amazon",
+    "real-estate",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "SCRAPEIT_API_KEY": {
+        "type": "string",
+        "title": "ScrapeIt API key",
+        "description": "Create one in app.scrapeit.io -> Workspace -> API Keys"
+      }
+    },
+    "required": [
+      "SCRAPEIT_API_KEY"
+    ]
+  },
+  "repository": "https://github.com/Scrapeit-io/scrapeit-cursor-plugin"
+}

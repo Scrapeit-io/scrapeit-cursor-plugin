@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "scrapeit": {
+      "url": "https://api.scrapeit.io/api/v1/mcp",
+      "headers": {
+        "x-api-key": "${SCRAPEIT_API_KEY}"
+      }
+    }
+  }
+}
